@@ -1,0 +1,48 @@
+/* App.css */
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.city-list ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.city-list li {
+  cursor: pointer;
+  padding: 10px;
+  background-color: #f4f4f4;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.city-list li:hover {
+  background-color: #ddd;
+}
+
+.city-forecast {
+  margin-top: 20px;
+}
+
+.details-section {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
